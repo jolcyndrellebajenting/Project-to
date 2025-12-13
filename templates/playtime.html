@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %} Playtime | SARify {% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/playtime.css') }}">
+
+<div class="container">
+    <div class="timer-box">
+        <p>TIMER</p>
+        <span>00:00:00</span>
+    </div>
+
+    <div class="top-pink"></div>
+
+    <div class="left-block pink-block"></div>
+    <div class="left-block green-block"></div>
+    <div class="left-block orange-block"></div>
+
+    <div class="right-block brown-top"></div>
+    <div class="right-block white-block"></div>
+    <div class="right-block brown-mid"></div>
+    <div class="right-block pink-bottom"></div>
+
+    <img src="{{ url_for('static', filename='logo.png') }}" class="character">
+
+    <button class="restart">RESTART</button>
+    <button class="exit">EXIT</button>
+</div>
+{% endblock %}

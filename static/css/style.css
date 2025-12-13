@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --font-inter: 'Inter', sans-serif;
+    --primary-color: #FE6244;
+    --primary-color-dark: #cf3b25;
+    --border-button-color: #DC0E0E;
+    --background-color: #fefefe;
+    --text-color: #333333;
+    --white-color: #FFFFFF;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-inter);
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    flex-direction: column;
+    position: relative;
+}
+
+header {
+    background-color: var(--primary-color);
+    padding: 20px;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;    
+    justify-content: space-between;
+    box-shadow: var(--box-shadow);
+    top: 0;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .logo h1 {
+    color: var(--white-color);
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header .logo img {
+    height: 40px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+    flex: 1;
+    overflow: auto;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 10px 0;
+    /* no fixed positioning so footer stays after main */
+    /* position: fixed; */
+    bottom: 0;
+    width: 100%;
+    box-shadow: var(--box-shadow);
+    font-size: 14px;
+}

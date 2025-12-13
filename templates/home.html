@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %} Home | SARify {% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+
+<div class="welcome-section">
+    <h2>Welcome to SARify!</h2>
+    <p>Your ultimate destination for engaging and educational search-and-rescue simulations. Dive into thrilling scenarios, enhance your skills, and make a difference in virtual rescue missions.</p>
+    <a href="{{ url_for('dashboard') }}" class="get-started-btn">Get Started</a>
+</div>
+
+<div class="features-section">
+    <h2>Features</h2>
+    <div class="feature">
+        <h3>Realistic Simulations</h3>
+        <p>Experience lifelike search-and-rescue scenarios designed to challenge and educate.</p>
+    </div>
+    <div class="feature">
+        <h3>Interactive Learning</h3>
+        <p>Engage with interactive modules that teach essential SAR techniques and strategies.</p>
+    </div>
+    <div class="feature">
+        <h3>Community Challenges</h3>
+        <p>Join a community of enthusiasts and participate in regular challenges to test your skills.</p>
+    </div>
+</div>
+
+{% endblock %}

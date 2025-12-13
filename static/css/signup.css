@@ -1,0 +1,79 @@
+form {
+    margin-top: 20px;
+    padding: 2em;
+    border: 1px solid #CCC;
+    border-radius: 1em;
+    width: 700px;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+h2 {
+    font-size: 2em;
+    color: var(--text-color);
+}
+
+.field {
+    margin-bottom: 1em;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field label {
+    font-size: 1em;
+    color: var(--text-color);
+}
+
+.field input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #CCC;
+    border-radius: 0.5em;
+}
+
+.field span {
+    text-align: right;
+    font-size: 0.9em;
+    color: var(--primary-color);
+    transition: text-decoration 0.3s ease;
+}
+
+.field span:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 0.5em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--primary-color-dark);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+p {
+    font-size: 1em;
+    color: var(--text-color);
+    margin-top: 10px;
+}
+
+p a {
+    color: var(--primary-color);
+    text-decoration: none;
+}

@@ -1,0 +1,47 @@
+h1 {
+    font-size: 3em;
+    color: #333333;
+    text-align: center;
+    margin-top: 20px;
+    font-family: var(--font-inter);
+    font-style: italic;
+    font-weight: bold;
+}
+
+p {
+    font-size: 1.2em;
+    color: #666666;
+    text-align: center;
+    margin: 20px 0;
+    font-family: var(--font-inter);
+}
+
+.auth-btns {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#sign-in-btn, #sign-up-btn {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: 1px solid var(--primary-color);
+    background-color: var(--white-color);
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: var(--font-inter);
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: 300px;
+    box-shadow: var(--box-shadow);
+}
+
+#sign-in-btn:hover, #sign-up-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+#sign-in-btn:active, #sign-up-btn:active {
+    transform: scale(0.98);
+}

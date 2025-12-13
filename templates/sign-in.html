@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %} Log In | SARify {% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="/static/css/signin.css">
+
+<form action="">
+    <h2>Log In</h2>
+
+    <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        <span>Forgot Password?</span>
+    </div>
+
+    <button id="login-submit-btn">Log In</button>
+
+    <p>Don't have an account? <a href="/signup" id="signUpLink">Sign Up</a></p>
+</form>
+
+<script src="/static/js/sign-in.js"></script>
+{% endblock %}
